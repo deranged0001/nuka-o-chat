@@ -1,0 +1,10 @@
+# Cache do Godot, recriado ao abrir o projeto
+.godot/
+# Executáveis gerados: passam do limite de 100 MB por arquivo do GitHub
+/modelo-godot/
+/versao-da-turma/
+/Nuka o Chat - turma/
+*.zip
+# Fora do repositório público: música com direito autoral e notas pessoais do grupo
+/jogo/sons/combo.mp3*
+/notas-do-jogo.md
